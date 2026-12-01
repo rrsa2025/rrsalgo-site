@@ -21,14 +21,14 @@ Records read "X of N" (picks won of picks graded). Value plays, anytime TDs and 
 - Regular season, backtest: free picks 499 of 692 (72.1%); members card 876 of 1382 (63.4%); 2026-03-29 to 2026-09-27
 
 ## NFL record (live, 2026 season)
-- Free picks: 125 of 194
-- Members (all props incl. free): 318 of 546
-- Anytime TDs (main edition): 37 of 63 (+1.84 units)
+- Free picks: 127 of 196
+- Members (all props incl. free): 323 of 551
+- Anytime TDs (main edition): 38 of 64 (+2.46 units)
 - Members EV plays: 9 of 20 (-0.54 units)
 - All-Access premium unders: 18 of 30 (+0.49 units)
 - High-confidence spread picks: 24 of 46
 - Strong moneylines: 0 of 1 (-1.00 units)
-- Strong spreads: 1 of 1 (+0.91 units)
+- Strong spreads: 1 of 2 (-0.09 units)
 
 ## Key pages
 - Home: https://rrsalgo.com/
