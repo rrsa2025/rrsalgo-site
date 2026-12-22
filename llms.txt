@@ -21,11 +21,11 @@ Records read "X of N" (picks won of picks graded). Value plays, anytime TDs and 
 - Regular season, backtest: free picks 499 of 692 (72.1%); members card 876 of 1382 (63.4%); 2026-03-29 to 2026-09-27
 
 ## NFL record (live, 2026 season)
-- Free picks: 171 of 252
-- Members (all props incl. free): 441 of 719
+- Free picks: 171 of 249
+- Members (all props incl. free): 440 of 708
 - Anytime TDs (main edition): 53 of 86 (+8.95 units)
 - Members EV plays: 9 of 20 (-0.54 units)
-- All-Access premium unders: 18 of 31 (-0.51 units)
+- All-Access premium unders: 17 of 30 (-1.28 units)
 - High-confidence spread picks: 33 of 60
 - Strong moneylines: 0 of 2 (-2.00 units)
 - Strong spreads: 2 of 3 (+0.82 units)
